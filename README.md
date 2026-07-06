@@ -24,8 +24,9 @@ richter@dev:~$ whoami
 
 ![Python](https://img.shields.io/badge/-Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/-TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![PHP](https://img.shields.io/badge/-PHP-0d1117?style=for-the-badge&logo=php&logoColor=777BB4)
-![C](https://img.shields.io/badge/-C-0d1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/-C%2B%2B-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
 ![HTML5](https://img.shields.io/badge/-HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/-CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6)
 
@@ -40,6 +41,7 @@ richter@dev:~$ whoami
 
 ![Arduino](https://img.shields.io/badge/-Arduino-0d1117?style=for-the-badge&logo=arduino&logoColor=00979D)
 ![RaspberryPi](https://img.shields.io/badge/-Raspberry_Pi-0d1117?style=for-the-badge&logo=raspberrypi&logoColor=A22846)
+![PlatformIO](https://img.shields.io/badge/-PlatformIO-0d1117?style=for-the-badge&logo=platformio&logoColor=F5822A)
 
 </div>
 
@@ -49,10 +51,10 @@ richter@dev:~$ whoami
 
 | Project | Description | Stack |
 |---|---|---|
-| **[devops-midterm](https://github.com/RichterVhon/devops-midterm)** | Automated image processing pipeline with a full CI workflow, GitHub Actions running lint, test, and deploy stages end to end. | `Python` `CI/CD` `GitHub Actions` |
+| **[evolved-fitness-2](https://github.com/RichterVhon/evolved-fitness-2)** | Fitness tracking web app built with Next.js. | `TypeScript` `Next.js` |
+| **[RUSTA_IOT](https://github.com/RichterVhon/RUSTA_IOT)** | Firmware for an IoT-enabled coffee roaster, built on the PlatformIO framework. | `C++` `PlatformIO` `IoT` |
 | **[primeCoreBackEnd](https://github.com/RichterVhon/primeCoreBackEnd)** | Production-ready backend API service handling core application logic and data endpoints. | `PHP` `Backend` `REST API` |
-| **[devops-directive-github-actions-course](https://github.com/RichterVhon/devops-directive-github-actions-course)** | Hands-on coursework covering GitHub Actions from fundamentals to advanced pipeline patterns. | `Python` `GitHub Actions` `Learning` |
-| **[VibeCheck](https://github.com/RichterVhon/VibeCheck-DELACRUZFRANCO)** | Interactive front-end web app built as a lab collaboration project. | `JavaScript` `Web` |
+| **[WebEngProj](https://github.com/RichterVhon/WebEngProj)** | Web engineering elective final project. | `TypeScript` `Web` |
 
 <br/>
 
@@ -74,7 +76,7 @@ richter@dev:~$ whoami
 <div align="center">
 
 [![Email](https://img.shields.io/badge/-Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:jocephdelacruz@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/richter-vhon-dela-cruz-3602b8171/)
 
 </div>
 
