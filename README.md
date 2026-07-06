@@ -44,79 +44,46 @@ richter@dev:~$ whoami
 </div>
 
 <br/>
+
 ## `> featured_projects --pinned`
+
+| Project | Description | Stack |
+|---|---|---|
+| **[devops-midterm](https://github.com/RichterVhon/devops-midterm)** | Automated image processing pipeline with a full CI workflow, GitHub Actions running lint, test, and deploy stages end to end. | `Python` `CI/CD` `GitHub Actions` |
+| **[primeCoreBackEnd](https://github.com/RichterVhon/primeCoreBackEnd)** | Production-ready backend API service handling core application logic and data endpoints. | `PHP` `Backend` `REST API` |
+| **[devops-directive-github-actions-course](https://github.com/RichterVhon/devops-directive-github-actions-course)** | Hands-on coursework covering GitHub Actions from fundamentals to advanced pipeline patterns. | `Python` `GitHub Actions` `Learning` |
+| **[VibeCheck](https://github.com/RichterVhon/VibeCheck-DELACRUZFRANCO)** | Interactive front-end web app built as a lab collaboration project. | `JavaScript` `Web` |
+
+<br/>
+
+## `> github_stats --fetch`
 
 <div align="center">
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+<img src="https://github-readme-stats.vercel.app/api?username=RichterVhon&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RichterVhon&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" width="27%" />
 
-      **[devops-midterm](https://github.com/RichterVhon/devops-midterm)**
-      Automated image processing pipeline built with a full CI workflow, GitHub Actions running lint, test, and deploy stages end to end.
-      `Python` `CI/CD` `GitHub Actions`
+<img src="https://streak-stats.demolab.com?user=RichterVhon&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="65%" />
 
-      </td>
-      <td width="50%" valign="top">
+</div>
 
-      **[primeCoreBackEnd](https://github.com/RichterVhon/primeCoreBackEnd)**
-      Production-ready backend API service handling core application logic and data endpoints.
-      `PHP` `Backend` `REST API`
+<br/>
 
-      </td>
-      </tr>
-      <tr>
-      <td width="50%" valign="top">
+## `> connect --socials`
 
-      **[devops-directive-github-actions-course](https://github.com/RichterVhon/devops-directive-github-actions-course)**
-      Hands-on coursework covering GitHub Actions from fundamentals to advanced pipeline patterns.
-      `Python` `GitHub Actions` `Learning`
+<div align="center">
 
-      </td>
-      <td width="50%" valign="top">
+[![Email](https://img.shields.io/badge/-Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:jocephdelacruz@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)
 
-      **[VibeCheck](https://github.com/RichterVhon/VibeCheck-DELACRUZFRANCO)**
-      Interactive front-end web app built as a lab collaboration project.
-      `JavaScript` `Web`
+</div>
 
-      </td>
-      </tr>
-      </table>
+<br/>
 
-      </div>
+<div align="center">
 
-      <br/>
-      ## `> github_stats --fetch`
+![Profile Views](https://komarev.com/ghpvc/?username=RichterVhon&color=58a6ff&style=flat-square&label=profile+views)
 
-      <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
 
-      <img src="https://github-readme-stats.vercel.app/api?username=RichterVhon&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true" width="49%" />
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RichterVhon&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" width="27%" />
-
-      <img src="https://streak-stats.demolab.com?user=RichterVhon&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="65%" />
-
-      </div>
-
-      <br/>
-
-      ## `> connect --socials`
-
-      <div align="center">
-
-      [![Email](https://img.shields.io/badge/-Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:jocephdelacruz@gmail.com)
-      [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)
-
-      </div>
-
-      <br/>
-
-      <div align="center">
-
-      ![Profile Views](https://komarev.com/ghpvc/?username=RichterVhon&color=58a6ff&style=flat-square&label=profile+views)
-
-      <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
-
-      </div>
-      
-  </tr>
-</table>
+</div>
